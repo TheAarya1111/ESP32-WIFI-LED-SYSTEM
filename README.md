@@ -3,7 +3,7 @@
 A simple IoT project where an ESP32 creates its own Wi-Fi network and hosts a web dashboard. Any phone or laptop can connect to it and switch an LED on or off from a browser, with no internet or router needed.
 
 ## Demo
-- [Watch the demo video](PROJECTESP32.mp4)
+- [Watch the demo video](demovideo.mp4)
 - [Project certificate](CERTIFICATE.jpg)
 
 ## Overview
